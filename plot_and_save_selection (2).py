@@ -24,7 +24,11 @@ matplotlib.use("TkAgg")
 import matplotlib.pyplot as plt
 from matplotlib.widgets import SpanSelector, Button
 
+<<<<<<< HEAD
 FS = 391  # Sampling frequency in Hz (samples are at 500 Hz)
+=======
+FS = 500.0  # Sampling frequency in Hz (samples are at 500 Hz)
+>>>>>>> 075be7ed798a419ae58f493381b70e0bc4b88751
 DEFAULT_LOW = 0.3
 DEFAULT_HIGH = 5.0
 
